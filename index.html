@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand fst-italic " href="#"><h3>shabnum siddique</h3><p class="tagline">photography</p></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon "></span>
+    </button>
+    <div class="collapse navbar-collapse " id="navbarNav">
+      <ul class="navbar-nav  mx-auto gap-lg-6 fs-6">
+        <li class="nav-item ">
+          <a class="nav-link active " aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="portfolio.html">Portfolio</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="services.html">services</a>
+        </li>
+<li class="nav-item">
+          <a class="nav-link" href="blog.html">Blog</a>
+        </li>
+<li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+
+      </ul>
+      <div class="navbar-icon">
+        
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-youtube"></i>
+      </div>
+    </div>
+  </div>
+</nav>
+    <!-- <div class="navbar">
+        <div class="logo">
+            <h1>shabnum siddique</h1>
+            <p>photography</p>
+        </div>
+
+        <ul>
+            <li><a href="Home">Home</a></li>
+            <li><a href="About">About</a></li>
+            <li><a href="Portfolio">Portfolio</a></li>
+            <li><a href="Services">Services</a></li>
+            <li><a href="Blog">Blog</a></li>
+            <li><a href="Contact">Contact</a></li>
+
+
+        </ul>
+        <div>
+            <img src="img/f.png" alt="">
+            <img src="img/insta.png" alt="">
+            <img src="img/t.png" alt="">
+            <img src="img/youtub.png" alt="">
+        </div>
+    </div> -->
+    <div class="hero-section">
+
+        <div class="hero-text">
+            <h3>Capturing Life's Beautiful Moments</h3>
+            <h1>Creating Memories <br>That Last Forever</h1>
+            <p>Hi, I'm Shabnum siddique, a passionate photographer dedicated to capturing life's most beautiful moments
+                with creativity, emotion, and attention to detail. Every photograph tells a unique story that lasts a
+                lifetime.
+            </p>
+            <div class="hero-button ">
+                <a href="View-Portfolio.html" class="hero-btn">View Portfolio</a>
+                <a href="Contact.html"class="hero-btn" >Contact Me</a>
+
+            </div>
+
+        </div>
+    </div>
+    <!-- about -->
+    <div class="about">
+        <div class="about-img">
+            <div class="one-img">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxvt5XnVcbcNHjImjdxy2fDk4amqgOKplJ2X42QC9Yc48oBh90S1qrGGc&s=10"
+                    alt="">
+            </div>
+            <div class="two-img">
+                <div><img
+                        src="data:image/jpeg;base64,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"
+                        alt=""></div>
+                <!-- <div><img -->
+                <div class="three-img"><img
+                        src="https://images.unsplash.com/photo-1621621667797-e06afc217fb0?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y291cGxlJTIwd2VkZGluZyUyMHNob290fGVufDB8fDB8fHww"
+                        alt=""></div>
+            </div>
+        </div>
+        <div class="about-text">
+            <h6>About Me</h6>
+            <h1>I'm Shabnum siddique</h1>
+            <p>Photography is more than my passion—it's my way of preserving emotions and unforgettable moments. I
+                specialize in wedding, portrait, event, and nature photography, creating timeless images that people can
+                cherish forever. </p>
+
+            <div class="about-icons">
+                <div>
+                    <i class="fa-regular fa-camera">
+                        <h4>Professional Equipment</h4>
+                    </i>
+                </div>
+                <div><i class="fa-regular fa-lightbulb">
+                        <h4>Creative Vision</h4>
+                    </i></div>
+                <div><i class="fa-solid fa-pencil">
+                        <h4>Attention to Detail</h4>
+                    </i></div>
+                <div><i class="fa-regular fa-heart">
+                        <h4>Passion for Photograph</h4>
+                    </i></div>
+
+            </div>
+        </div>
+    </div>
+    <!-- portfolio -->
+    <div class="portfolio">
+        <div class="portfolio-heading">
+            <h6>My Work</h6>
+            <h2>Featured Portfolio</h2>
+        </div>
+        <!-- Cards -->
+        <div class="portfolio-gallery">
+            <div class="portfolio-gallery-cards"><img
+                    src="https://i.pinimg.com/736x/c7/6a/45/c76a450e1997575dd343eaa93b937306.jpg" alt="">
+                <div class="gallery-text">
+                    <h3>Portraits</h3>
+                </div>
+            </div>
+            <div class="portfolio-gallery-cards"><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkd-4qhSg181BVEZ5vTWi7mgfltf-_zOCIWHEIQ8uPZQ&s=10"
+                    alt="">
+                <div class="gallery-text">
+                    <h3>weddings</h3>
+                </div>
+            </div>
+            <div class="portfolio-gallery-cards"><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ4ywpUFcr7301ORKmbcOi7lvYcchgWqOnxpYLRaan17KZTj_IQ8K-u80&s=10"
+                    alt="">
+                <div class="gallery-text">
+                    <h3>landscapes</h3>
+                </div>
+            </div>
+            <div class="portfolio-gallery-cards"><img
+                    src="https://shotsbycharlotte.com/wp-content/uploads/2025/01/ShotsbyCharlotte-NBCGala-56-min-scaled.webp"
+                    alt="">
+                <div class="gallery-text">
+                    <h3>events</h3>
+                </div>
+            </div>
+            <div class="portfolio-gallery-cards"><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSav6gapBfRGkNfnd1DVNAyi13UBGAnJj20ok5fVtALGd4WM2Yedz2_FPlg&s=10"
+                    alt="">
+                <div class="gallery-text">
+                    <h3>Street Photography</h3>
+                </div>
+            </div>
+            <div class="portfolio-gallery-cards"><img
+                    src="https://img.magnific.com/free-photo/stunning-waterfall-landscape_23-2151913872.jpg" alt="">
+                <div class="gallery-text">
+                    <h3>Nature</h3>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    <!-- counter-section -->
+    <div class="counter-section">
+        <div class="counter-box">
+            <div><i><i class="fa-regular fa-camera"></i></i></div>
+            <div>
+                <h1>500+</h1>
+                <p>photo captured</p>
+            </div>
+        </div>
+        <div class="counter-box">
+            <div><i class="fa-solid fa-face-smile"></i></div>
+            <div>
+                <h1>300+</h1>
+                <p>happy clients</p>
+            </div>
+        </div>
+        <div class="counter-box">
+            <div><i class="fa-solid fa-award"></i></div>
+            <div>
+                <h1>6+</h1>
+                <p>years experiences</p>
+            </div>
+        </div>
+        <div class="counter-box">
+            <div><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+                <h1>20+</h1>
+                <p>awords won</p>
+            </div>
+        </div>
+    </div>
+    <!-- footer -->
+    <div class="footer">
+        <div class="footer-logo">
+
+            <h1>shabnum siddique</h1>
+            <h6>Photography</h6>
+            <p>Capturing life's most precious moments <br>with creativity, passion, and <br> professionalism. Every
+                photograph <br> tells a story that lasts forever.</p>
+            <div class="social-icons">
+                <!-- <i class="fa-brands fa-facebook"></i> -->
+
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+
+        </div>
+
+        <div class="footer-links">
+            <h6>Quick Links</h6>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-services">
+            <h6>Services</h6>
+            <ul>
+                <li><a href="#">Wedding Photography</a></li>
+                <li><a href="#">Portrait Photography</a></li>
+                <li><a href="#">Event Photography</a></li>
+                <li><a href="#">Commercial Photography</a></li>
+                <li><a href="">Landscape Photography</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <h6>Contact Info</h6>
+            <div class="contact-item">
+                <div><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                    <p>karachi, pakistan</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div><i class="fa-solid fa-phone"></i></div>
+                <div>
+                    <p>+92301234567</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                    <p>malaikashabnum@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div><i class="fa-solid fa-globe"></i></div>
+                <div>
+                    <p>www.malaikashabnum.com</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    
+    <div class="second-footer">
+        @2026 malaika shabnum photography .all rights reserved. designed with 🤎 by malaika shabnum
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
