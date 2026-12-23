@@ -12,7 +12,24 @@ body {
 }
 
 
+/* Navbar Hover */
+.navbar-nav .nav-link {
+    transition: all 0.3s ease;
+}
 
+.navbar-nav .nav-link:hover {
+    color: #cf8607 !important;
+}
+
+/* Social Icons Hover */
+.navbar-icon a i {
+    transition: all 0.3s ease;
+}
+
+.navbar-icon a:hover i {
+    color: #d49a35 !important;
+    transform: scale(1.2);
+}
 .navbar {
     width: 100%;
 
@@ -588,6 +605,14 @@ body {
 }
 
 /* footer */
+.social-icons a i {
+    transition: 0.3s;
+}
+
+.social-icons a i:hover {
+    color: #d49a35;
+    transform: scale(1.2);
+}
 .footer {
     width: 100%;
     height: auto;
@@ -812,7 +837,20 @@ body {
 
 }
 
+.contact-icon-section a {
+    text-decoration: none;
+    color: #212529;
+}
 
+.contact-icon-section i {
+    color: #d49a35;
+    transition: 0.3s;
+    font-size: 40px;
+}
+
+.contact-icon-section i:hover {
+    color: #000;
+}
 .contact-section i {
     font-size: 50px;
     color: #f8a304;
@@ -1193,8 +1231,25 @@ span {
     font-size: 30px;
 }
 
+/* footer.html */
+.footer-contact .contact-item a {
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
 
+.footer-contact .contact-item a:hover {
+    color: #d49a35;
+}
 
+.footer-contact .contact-item i {
+    transition: all 0.3s ease;
+}
+
+.footer-contact .contact-item:hover i {
+    color: #d49a35;
+    transform: scale(1.2);
+}
 
 /* blog.html */
 .blog-section {
@@ -3107,7 +3162,14 @@ width: 100%;
 
     /* .about.html */
 
-
+.about-page-position h1,
+.about-page-position p {
+    color: #b87502;
+    font-size: 30px;
+    font-weight: bolder;
+    
+    padding: 10px 0;
+}
     .about-page {
         display: flex;
         flex-direction: column;
